@@ -27,7 +27,7 @@ const old = "/free-realms-revival/";
 if (location.pathname.startsWith(old)) {
   const link = document.getElementById("new");
   link.href += location.pathname.slice(old.length) + location.search + location.hash;
-  setTimeout(() => location.replace(link.href), 4000);
+  setTimeout(() => location.replace(link.href), 3000);
 }
 </script>
 </body>
